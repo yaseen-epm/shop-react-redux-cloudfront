@@ -1,3 +1,11 @@
+# URL
+- public S3(Public access Bucket) : http://myfebucketpublic.s3-website-us-east-1.amazonaws.com
+- Private S3(Access with cloudfront) : https://infrastack2-deploymentfrontendbucket67ceb713-p2on2cf2fkae.s3.us-east-1.amazonaws.com
+- Cloudfront URL : https://de3o65zfo751b.cloudfront.net/
+
+# Optional Task one NPM command(Can be improved using cloud formation(YAML))
+- npm run build:all (should be inside infra folder)
+
 # React-shop-cloudfront
 
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
